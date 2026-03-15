@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>GFG RIT Chennai</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:#ffffff;
+border-bottom:2px solid #e5e5e5;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 40px;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+text-decoration:none;
+color:#0a8f5c;
+}
+
+.logo{
+width:45px;
+margin-right:10px;
+}
+
+.logo-text{
+display:flex;
+flex-direction:column;
+}
+
+.top-links a{
+margin-left:20px;
+color:#0a8f5c;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#0a8f5c,#ffffff);
+padding:60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.hero-text{
+width:55%;
+color:#063d29;
+animation:fadeIn 2s;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+.placement{
+background:white;
+padding:25px;
+border-radius:10px;
+color:black;
+width:260px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+width:200px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card i{
+font-size:35px;
+color:#0a8f5c;
+}
+
+.cards a{
+text-decoration:none;
+color:black;
+}
+
+/* CLUB */
+
+.club{
+background:white;
+padding:60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.club-text{
+width:60%;
+}
+
+.club-logo img{
+width:200px;
+animation:float 3s infinite;
+}
+
+/* WHY GFG */
+
+.why{
+padding:60px;
+background:#f8f8f8;
+text-align:center;
+}
+
+.why-container{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:30px;
+}
+
+.why-box{
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:.3s;
+}
+
+.why-box:hover{
+transform:scale(1.05);
+}
+
+.why-box i{
+font-size:35px;
+color:#0a8f5c;
+margin-bottom:10px;
+}
+
+/* STATISTICS */
+
+.stats{
+background:linear-gradient(120deg,#0a8f5c,#ffffff);
+padding:60px;
+display:flex;
+justify-content:center;
+gap:80px;
+text-align:center;
+}
+
+.stat h2{
+font-size:40px;
+color:#063d29;
+}
+
+/* COURSES */
+
+.courses{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+.course-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.course{
+width:200px;
+background:#f9f9f9;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.course i{
+font-size:35px;
+color:#0a8f5c;
+}
+
+/* REVIEWS */
+
+.reviews{
+padding:60px;
+text-align:center;
+background:#f8f8f8;
+}
+
+.review-slider{
+width:60%;
+margin:auto;
+overflow:hidden;
+position:relative;
+}
+
+.review{
+display:none;
+font-size:18px;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.review.active{
+display:block;
+animation:fadeIn 1s;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+display:flex;
+justify-content:space-between;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo-area">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" class="logo">
+
+<div class="logo-text">
+<b>GeeksforGeeks</b>
+<small>Rajalakshmi Institute of Technology</small>
+</div>
+
+</a>
+
+<div class="top-links">
+
+<a href="https://www.geeksforgeeks.org/">GFG Official Page</a>
+<a href="login.html">Login</a>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Welcome to the GFG Community Club</h1>
+
+<p>
+The GeeksforGeeks Campus Club helps students learn coding,
+prepare for placements and build real world projects.
+</p>
+
+</div>
+
+<div class="placement">
+
+<h3>Placement Records</h3>
+
+<p>Highest Package: ₹18 LPA</p>
+<p>Average Package: ₹6.5 LPA</p>
+
+<a href="placement.html">View Records</a>
+
+</div>
+
+</section>
+
+<!-- CARDS -->
+
+<section class="cards">
+
+<a href="club.html">
+<div class="card">
+<i class="fa-solid fa-users"></i>
+<h3>Club</h3>
+</div>
+</a>
+
+<a href="events.html">
+<div class="card">
+<i class="fa-solid fa-calendar"></i>
+<h3>Events</h3>
+</div>
+</a>
+
+<a href="resources.html">
+<div class="card">
+<i class="fa-solid fa-book"></i>
+<h3>Resources</h3>
+</div>
+</a>
+
+<a href="community.html">
+<div class="card">
+<i class="fa-solid fa-code"></i>
+<h3>Community</h3>
+</div>
+</a>
+
+<a href="contact.html">
+<div class="card">
+<i class="fa-solid fa-envelope"></i>
+<h3>Contact</h3>
+</div>
+</a>
+
+</section>
+
+<!-- CLUB DETAILS -->
+
+<section class="club">
+
+<div class="club-text">
+
+<h2>About the Club</h2>
+
+<p>
+The GFG Campus Club at Rajalakshmi Institute of Technology
+is a student developer community focused on coding,
+software development and interview preparation.
+</p>
+
+<p>
+Students participate in workshops, hackathons,
+coding contests and collaborative projects.
+</p>
+
+</div>
+
+<div class="club-logo">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg">
+
+</div>
+
+</section>
+
+<!-- WHY GFG -->
+
+<section class="why">
+
+<h2>Why GeeksforGeeks is Important</h2>
+
+<div class="why-container">
+
+<div class="why-box">
+<i class="fa-solid fa-laptop-code"></i>
+<h3>Learn Coding</h3>
+<p>Thousands of tutorials and coding problems.</p>
+</div>
+
+<div class="why-box">
+<i class="fa-solid fa-trophy"></i>
+<h3>Interview Prep</h3>
+<p>Prepare for top tech company interviews.</p>
+</div>
+
+<div class="why-box">
+<i class="fa-solid fa-users"></i>
+<h3>Developer Community</h3>
+<p>Connect with millions of programmers.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- STATISTICS -->
+
+<section class="stats">
+
+<div class="stat">
+<h2 id="s1">0</h2>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h2 id="s2">0</h2>
+<p>Workshops</p>
+</div>
+
+<div class="stat">
+<h2 id="s3">0</h2>
+<p>Hackathons</p>
+</div>
+
+</section>
+
+<!-- COURSES -->
+
+<section class="courses">
+
+<h2>Popular Courses</h2>
+
+<div class="course-container">
+
+<div class="course">
+<i class="fa-solid fa-brain"></i>
+<p>Artificial Intelligence</p>
+</div>
+
+<div class="course">
+<i class="fa-solid fa-database"></i>
+<p>Data Science</p>
+</div>
+
+<div class="course">
+<i class="fa-solid fa-robot"></i>
+<p>Machine Learning</p>
+</div>
+
+<div class="course">
+<i class="fa-solid fa-globe"></i>
+<p>Web Development</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+
+<h2>Student Reviews</h2>
+
+<div class="review-slider">
+
+<div class="review active">Joining GFG club improved my DSA knowledge – Arun</div>
+
+<div class="review">Workshops helped me build real projects – Priya</div>
+
+<div class="review">Coding contests prepared me for placements – Karthik</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div>
+
+<h3>Contact Us</h3>
+
+<i class="fab fa-instagram"></i>
+<i class="fab fa-x-twitter"></i>
+<i class="fab fa-linkedin"></i>
+<i class="fa fa-envelope"></i>
+
+</div>
+
+<div>
+
+<h3>Courses</h3>
+
+<p>Artificial Intelligence</p>
+<p>Data Science</p>
+<p>Machine Learning</p>
+<p>Web Development</p>
+
+</div>
+
+</footer>
+
+<script>
+
+/* COUNTER */
+
+function counter(id,end){
+let i=0
+let interval=setInterval(function(){
+i++
+document.getElementById(id).innerText=i
+if(i==end) clearInterval(interval)
+},20)
+}
+
+counter("s1",500)
+counter("s2",40)
+counter("s3",25)
+
+/* REVIEW SLIDER */
+
+let slides=document.querySelectorAll(".review")
+let current=0
+
+setInterval(function(){
+
+slides[current].classList.remove("active")
+
+current=(current+1)%slides.length
+
+slides[current].classList.add("active")
+
+},3000)
+
+</script>
+
+</body>
+</html>

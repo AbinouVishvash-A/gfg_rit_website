@@ -1,0 +1,391 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>GFG Community - RIT Chennai</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:white;
+border-bottom:2px solid #e5e5e5;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 40px;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+text-decoration:none;
+color:#0a8f5c;
+}
+
+.logo{
+width:45px;
+margin-right:10px;
+}
+
+.top-links a{
+margin-left:20px;
+color:#0a8f5c;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#0a8f5c,#ffffff);
+padding:70px;
+text-align:center;
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:40px;
+color:#063d29;
+}
+
+/* COMMUNITY ACTIVITIES */
+
+.activities{
+padding:60px;
+background:white;
+text-align:center;
+}
+
+.activity-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.activity{
+background:#f9f9f9;
+padding:25px;
+width:230px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:.3s;
+}
+
+.activity:hover{
+transform:scale(1.05);
+}
+
+.activity i{
+font-size:40px;
+color:#0a8f5c;
+margin-bottom:10px;
+}
+
+/* STATISTICS */
+
+.stats{
+background:#f8f8f8;
+padding:60px;
+display:flex;
+justify-content:center;
+gap:80px;
+text-align:center;
+}
+
+.stat h2{
+font-size:40px;
+color:#063d29;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+.review-slider{
+width:60%;
+margin:auto;
+}
+
+.review{
+display:none;
+font-size:18px;
+background:#f9f9f9;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.review.active{
+display:block;
+animation:fadeIn 1s;
+}
+
+/* JOIN */
+
+.join{
+padding:60px;
+text-align:center;
+background:#f8f8f8;
+}
+
+.join button{
+padding:12px 25px;
+background:#0a8f5c;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+.join button:hover{
+background:#066b45;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo-area">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" class="logo">
+
+<b>GeeksforGeeks RIT Chennai</b>
+
+</a>
+
+<div class="top-links">
+
+<a href="club.html">Club</a>
+<a href="events.html">Events</a>
+<a href="resources.html">Resources</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Developer Community</h1>
+
+<p>
+Connect with passionate programmers, collaborate on projects
+and grow together in the world of technology.
+</p>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section class="activities">
+
+<h2>Community Activities</h2>
+
+<div class="activity-container">
+
+<div class="activity">
+
+<i class="fa-solid fa-code"></i>
+
+<h3>Coding Meetups</h3>
+
+<p>Weekly sessions to practice programming together.</p>
+
+</div>
+
+<div class="activity">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Group Projects</h3>
+
+<p>Collaborate with students to build real applications.</p>
+
+</div>
+
+<div class="activity">
+
+<i class="fa-solid fa-comments"></i>
+
+<h3>Tech Discussions</h3>
+
+<p>Discuss latest technologies and programming trends.</p>
+
+</div>
+
+<div class="activity">
+
+<i class="fa-solid fa-trophy"></i>
+
+<h3>Coding Competitions</h3>
+
+<p>Participate in competitive programming contests.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATISTICS -->
+
+<section class="stats">
+
+<div class="stat">
+
+<h2 id="c1">0</h2>
+
+<p>Community Members</p>
+
+</div>
+
+<div class="stat">
+
+<h2 id="c2">0</h2>
+
+<p>Projects Built</p>
+
+</div>
+
+<div class="stat">
+
+<h2 id="c3">0</h2>
+
+<p>Coding Contests</p>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<h2>Student Experiences</h2>
+
+<div class="review-slider">
+
+<div class="review active">
+"The GFG community helped me improve my coding skills." – Arun
+</div>
+
+<div class="review">
+"I built my first web project through community collaboration." – Priya
+</div>
+
+<div class="review">
+"Coding contests improved my problem solving ability." – Karthik
+</div>
+
+</div>
+
+</section>
+
+<!-- JOIN -->
+
+<section class="join">
+
+<h2>Join the Community</h2>
+
+<p>
+Become part of the GFG developer community and start building amazing projects.
+</p>
+
+<button>Join Now</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 GeeksforGeeks Campus Club - Rajalakshmi Institute of Technology</p>
+
+</footer>
+
+<script>
+
+/* COUNTER */
+
+function counter(id,end){
+
+let i=0
+
+let interval=setInterval(function(){
+
+i++
+
+document.getElementById(id).innerText=i
+
+if(i==end) clearInterval(interval)
+
+},25)
+
+}
+
+counter("c1",450)
+counter("c2",120)
+counter("c3",35)
+
+/* TESTIMONIAL SLIDER */
+
+let slides=document.querySelectorAll(".review")
+let current=0
+
+setInterval(function(){
+
+slides[current].classList.remove("active")
+
+current=(current+1)%slides.length
+
+slides[current].classList.add("active")
+
+},3000)
+
+</script>
+
+</body>
+</html>
+```
